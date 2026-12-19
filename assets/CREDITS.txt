@@ -1,3 +1,13 @@
-muffins.svg and storefront.svg are original vector illustrations prepared for this teaching package.
-You may use and adapt them in CIS 211 coursework. They depict fictional examples, not real businesses.
-form-demo.js is supplied instructional support code; preserve it unchanged for the Project #2 HTML phase.
+Filename: pexels-kerim-isazade-2148708032-33448216.jpg
+Creator: Kerim Isazade
+Source: https://www.pexels.com/photo/33448216/
+License: Pexels License
+Used on: index.html
+
+Filename: pexels-arthousestudio-4627333.jpg
+Creator: ArtHouse Studio
+Source: https://www.pexels.com/photo/4627333/
+License: Pexels License
+Used on: about.html
+
+License information: https://www.pexels.com/license/
