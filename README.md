@@ -1,31 +1,37 @@
-# Project #2 — Replace with your fictional business name
+# Project #2 — Woodlawn Barbershop
 
 This repository contains a fictional student demonstration, not an operating business.
 
 ## Purpose and audience
-TODO: Explain the business and the people the site is designed to help.
+The purpose of this website is to help customers learn more about the services offered at Woodlawn Barbershop. Customers of all ages can view prices and compare services based on their preferences.
 
 ## Pages
-- `index.html`: TODO
-- `products.html`: TODO
-- `about.html`: TODO
-- `contact.html`: TODO
+- `index.html`: Introduction to Woodlawn Barbershop.
+- `products.html`: Services and prices.
+- `about.html`: Background information about the barbershop.
+- `contact.html`: Business hours and customer inquiry form.
 
 ## Live site
-TODO: Add your GitHub Pages site address after publishing.
+https://gsinanaj.github.io/cis211-project2/
+
+## Interactive features
+- Price Estimator: Calculates the total price based on the service and quantity selected.
+- Service Comparison: Compares the prices and estimated times of two services.
+
+Both features are located on the Services page.
+
+## How to use
+Open `index.html` in a web browser and use the navigation menu to access each page.
 
 ## Assets and credits
 The two SVG illustrations and `assets/form-demo.js` were supplied with the course materials.
-TODO: Identify any additional permitted sources you actually use.
+Both photographs were downloaded from Pexels. The sources are listed in `assets/CREDITS.txt`.
 
 ## Demo form limitation
 The form uses a supplied helper to prevent submission. It validates locally, but does
 not send a message or store the entered values. Use fictional test data only.
 
-Do not put student IDs, home addresses, real customer details, passwords, or private
-assignment reports in this public repository.
+All prices and service times are fictional.
 
 ## Development phases
-Start with HTML in this repository; add styles.css and two student-written features
-in script.js during later lessons. The HTML workshop is ungraded support, not a
-separate site or submission. The final Project #2 guide controls requirements.
+The HTML pages were completed first. CSS was then added to style the website. JavaScript was added to create both interactive features.
