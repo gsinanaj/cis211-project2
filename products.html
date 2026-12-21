@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Services | Woodlawn Barbershop</title>
 <link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
   <a href="#main-content">Skip to main content</a>
@@ -65,6 +66,64 @@
           <p>Price: $45</p>
         </article>
       </div>
+    </section>
+
+    <section>
+      <h2>Price Estimator</h2>
+      <p>Calculate a sample total for your selected service.</p>
+
+      <form id="estimate-form" novalidate>
+        <label for="service">Select a service</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service</option>
+          <option value="classic">Classic Haircut</option>
+          <option value="fade">Skin Fade</option>
+          <option value="beard">Beard Trim</option>
+          <option value="shape">Shape-Up</option>
+          <option value="kids">Kids Haircut</option>
+          <option value="combo">Haircut and Beard Combo</option>
+        </select>
+
+        <label for="quantity">Quantity (1-20)</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="20" step="1" value="1" required>
+
+        <button type="submit">Calculate Estimate</button>
+      </form>
+
+      <p id="estimate-result" role="status"></p>
+    </section>
+
+    <section>
+      <h2>Compare Services</h2>
+      <p>Compare the prices and estimated service times of two different services.</p>
+
+      <form id="compare-form" novalidate>
+        <label for="first-service">First service</label>
+        <select id="first-service" name="first-service" required>
+          <option value="">Choose a service</option>
+          <option value="classic">Classic Haircut</option>
+          <option value="fade">Skin Fade</option>
+          <option value="beard">Beard Trim</option>
+          <option value="shape">Shape-Up</option>
+          <option value="kids">Kids Haircut</option>
+          <option value="combo">Haircut and Beard Combo</option>
+        </select>
+
+        <label for="second-service">Second service</label>
+        <select id="second-service" name="second-service" required>
+          <option value="">Choose a service</option>
+          <option value="classic">Classic Haircut</option>
+          <option value="fade">Skin Fade</option>
+          <option value="beard">Beard Trim</option>
+          <option value="shape">Shape-Up</option>
+          <option value="kids">Kids Haircut</option>
+          <option value="combo">Haircut and Beard Combo</option>
+        </select>
+
+        <button type="submit">Compare Services</button>
+      </form>
+
+      <p id="compare-result" role="status"></p>
     </section>
   </main>
 
